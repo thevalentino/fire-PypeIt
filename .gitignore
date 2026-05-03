@@ -7,6 +7,7 @@ dist/*
 doc/_build/*
 doc/build_/*
 bin/bin/*
+*.par
 # Test folders that crop up
 keck_lris_blue_A/
 Calibrations/
