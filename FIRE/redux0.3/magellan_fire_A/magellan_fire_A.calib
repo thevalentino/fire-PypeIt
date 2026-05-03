@@ -1,0 +1,66 @@
+# Auto-generated calibration association file using PypeIt version:  2.0.1
+# UTC 2026-05-03T21:20:37.491+00:00
+# NOTE: DET01 is a placeholder for the reduced detectors/mosaics
+A:
+  --:
+    decker: default
+    dichroic: default
+    dispname: Echelle
+  0:
+    arc:
+      proc:
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/Calibrations/Arc_A_0_DET01.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/Calibrations/WaveCalib_A_0_DET01.fits
+      raw:
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0023.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0024.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0025.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0026.fits
+    pixelflat:
+      proc:
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/Calibrations/Flat_A_0_DET01.fits
+      raw:
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0001.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0002.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0003.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0004.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0005.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0006.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0007.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0008.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0009.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0010.fits
+    science:
+    - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0023.fits
+    - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0024.fits
+    - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0025.fits
+    - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0026.fits
+    standard:
+    - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0021.fits
+    - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0022.fits
+    tilt:
+      proc:
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/Calibrations/Tiltimg_A_0_DET01.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/Calibrations/Tilts_A_0_DET01.fits
+      raw:
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0020renorm.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0027renorm.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0023.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0024.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0025.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0026.fits
+    trace:
+      proc:
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/Calibrations/Edges_A_0_DET01.fits.gz
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/Calibrations/Slits_A_0_DET01.fits.gz
+      raw:
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0001.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0002.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0003.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0004.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0005.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0006.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0007.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0008.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0009.fits
+      - /Volumes/rapid/fire-PypeIt/FIRE/redux0.3/magellan_fire_A/../../data/fire_0010.fits

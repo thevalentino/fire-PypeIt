@@ -1,0 +1,56 @@
+# Auto-generated PypeIt input file using PypeIt version: 0.1.dev19136+gd5f8d74da
+# UTC 2026-03-28T22:27:15.946+00:00
+
+# User-defined execution parameters
+[rdx]
+    spectrograph = magellan_fire
+[reduce]
+    trim_edge = 8, 8
+[calibrations]
+    [[slitedges]]
+        trace_thresh = 5.0 
+        det_min_spec_length = 0.25
+        edge_thresh = 15.0
+        fit_niter = 2
+        fit_order = 6
+        pad = -4
+    [[tilts]]
+        rm_continuum = True
+        nfwhm_neigh = 3.0
+        spat_order = 2,1,1,1,2,2,1,2,1,1,1,1,1,2,2,2,2,2,2,2,1
+        cont_rej = 4,2
+        tracethresh = 5
+
+# Setup
+setup read
+Setup A:
+  decker: default
+  dichroic: default
+  dispname: Echelle
+setup end
+
+# Data block 
+data read
+ path ../../data
+        filename |        frametype |          ra |         dec |      target | dispname |  decker | binning |                mjd | airmass | exptime | dichroic | calib | comb_id | bkg_id
+  fire_0001.fits |  pixelflat,trace |   37.172702 | -28.9863905 |     QL flat |  Echelle | default |     1,1 |  2459953.507083334 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0002.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 | 2459953.5089351856 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0003.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 | 2459953.5100347227 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0004.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 |   2459953.51113426 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0005.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 |  2459953.512233797 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0006.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 | 2459953.5133333337 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0007.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 |  2459953.514432871 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0008.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 |  2459953.515532408 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0009.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 |  2459953.516631945 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0010.fits |  pixelflat,trace |  37.8314693 |  -28.986424 |     QL flat |  Echelle | default |     1,1 |  2459953.517743056 |     1.0 |    30.0 |  default |     0 |      -1 |     -1
+  fire_0020renorm.fits |             tilt |  61.8858831 |      1.3418 |    ThAr arc |  Echelle | default |     1,1 | 2459953.5354166673 |   1.197 |     2.0 |  default |     0 |      -1 |     -1
+  fire_0027renorm.fits |             tilt |  35.4364613 |  -9.3802182 |    ThAr arc |  Echelle | default |     1,1 | 2459953.6050231485 |   1.301 |     2.0 |  default |     0 |      -1 |     -1
+  fire_0021.fits |         standard |  45.1143421 |   1.3375563 |    HD18571A |  Echelle | default |     1,1 |  2459953.545034723 |   1.165 |    31.7 |  default |     0 |       1 |     -1
+  fire_0022.fits |         standard |  45.1146326 |   1.3368614 |    HD18571B |  Echelle | default |     1,1 |  2459953.546736112 |   1.166 |    31.7 |  default |     0 |       2 |     -1
+  fire_0023.fits | arc,science,tilt |  35.4363788 |  -9.3795792 | J0220-0929A |  Echelle | default |     1,1 |   2459953.55494213 |   1.097 |   908.8 |  default |     0 |       3 |     -1
+  fire_0024.fits | arc,science,tilt |  35.4370858 |  -9.3804412 | J0220-0929B |  Echelle | default |     1,1 | 2459953.5677893525 |   1.122 |   908.8 |  default |     0 |       4 |     -1
+  fire_0025.fits | arc,science,tilt |  35.4368359 |  -9.3804409 | J0220-0929B |  Echelle | default |     1,1 |  2459953.579745371 |   1.154 |   908.8 |  default |     0 |       4 |     -1
+  fire_0026.fits | arc,science,tilt |   35.436295 |  -9.3799958 | J0220-0929A |  Echelle | default |     1,1 | 2459953.5918750004 |   1.194 |   908.8 |  default |     0 |       3 |     -1
+data end
+
+
