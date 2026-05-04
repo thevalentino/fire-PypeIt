@@ -1,0 +1,5 @@
+[sensfunc]
+  algorithm = IR
+  star_mag = 8.63
+  star_type = A0
+
